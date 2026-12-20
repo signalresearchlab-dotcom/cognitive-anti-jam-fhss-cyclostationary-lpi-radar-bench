@@ -1,4 +1,6 @@
 {
+  "author": "Shahnawaz Khurram",
+  "organization": "Signal Research Lab",
   "capture_file": "data/fhss_12hop_16msps_capture.cf32",
   "capture_sha256": "e4b58ecea840a43fe9fa82557ab50e6b86351409c15cbbbbb9e7ae1bccf93ed4",
   "lpi_snr_db": -8.0,

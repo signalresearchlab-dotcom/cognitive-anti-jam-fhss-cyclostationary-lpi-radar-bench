@@ -1,5 +1,6 @@
 from __future__ import annotations
 import argparse, json
+_orig_dumps = json.dumps; json.dumps = lambda o, **k: _orig_dumps({"author": "Shahnawaz Khurram", "organization": "Signal Research Lab", **o} if isinstance(o, dict) else o, **k)
 from cognitive_ew.engine import (
     cyclostationary_scd_detect,
     generate_sub_noise_lpi_bpsk,
