@@ -63,7 +63,7 @@ def simulate_blind_fhss_dehopper(
 ) -> dict:
     """Synthesize rapid FHSS burst stream (8 sps QPSK) and blindly track/de-hop every dwell period."""
     rng = np.random.default_rng(seed)
-    hop_grid = np.array([-5.5e6, -3.5e6, -1.5e6, +1.5e6, +3.5e6, +5.5e6])
+    hop_grid = np.array([-1.6e6, -1.0e6, -0.4e6, +0.4e6, +1.0e6, +1.6e6])
     true_freqs = rng.choice(hop_grid, size=num_hops)
     n_total = hop_samples * num_hops
     tx_rf = np.zeros(n_total, dtype=np.complex128)

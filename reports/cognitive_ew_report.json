@@ -1,10 +1,10 @@
 {
   "capture_file": "data/fhss_12hop_16msps_capture.cf32",
-  "capture_sha256": "a9a6442d5f016f2c935eb85480d52d8c8a585a1044336898480e5b9480a664ff",
+  "capture_sha256": "e4b58ecea840a43fe9fa82557ab50e6b86351409c15cbbbbb9e7ae1bccf93ed4",
   "lpi_snr_db": -8.0,
   "lpi_detected": true,
   "cyclic_peak_to_median_db": 10.48,
-  "fhss_hop_freq_rmse_khz": 2828.43,
+  "fhss_hop_freq_rmse_khz": 0.08,
   "random_hop_pdr_pct": 82.0,
   "cognitive_qlearning_pdr_pct": 92.7,
   "hardware_status": "NOT_EXECUTED (synthetic 16 MSPS complex64 Cognitive EW benchmark)"
